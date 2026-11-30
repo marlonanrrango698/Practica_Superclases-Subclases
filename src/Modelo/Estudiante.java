@@ -18,7 +18,9 @@ public class Estudiante extends PersonaPrivate{
 
     public Estudiante() {
     }
-
+    
+    
+    
     public Estudiante(int idEstudiante, String carrera, int nivel, String numeroMatricula) {
         this.idEstudiante = idEstudiante;
         this.carrera = carrera;
