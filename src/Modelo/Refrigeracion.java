@@ -52,6 +52,20 @@ public class Refrigeracion extends Producto{
     public void setTemperaturaConservacion(String temperaturaConservacion) {
         this.temperaturaConservacion = temperaturaConservacion;
     }
+
+    
+    
+    
+    @Override
+    public String toString() {
+        return "\n--- DATOS DE REFRIGERACION ---"
+        + super.toString()
+        + "\nID Refrigeracion: " + idRefrigeracion
+        + "\nFecha Caducidad: " + fechaCaducidad
+        + "\nTemperatura Conservacion: " + temperaturaConservacion;
+    }
+
+
     
     
     

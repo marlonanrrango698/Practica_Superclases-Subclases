@@ -41,6 +41,11 @@ public class Cliente extends PersonaPrivate{
     public void setHistorialCompras(String historialCompras) {
         this.historialCompras = historialCompras;
     }
+
+    @Override
+    public void imprimir() {
+        super.imprimir(); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/OverriddenMethodBody
+    }
     
     
     

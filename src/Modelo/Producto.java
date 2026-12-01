@@ -75,4 +75,17 @@ public class Producto {
     public void setIva(double iva) {
         this.iva = iva;
     }
+
+    @Override
+    public String toString() {
+        return "\n--- DATOS DEL PRODUCTO ---"
+            + "\nID Producto: " + idProducto
+            + "\nNombre: " + nombre
+            + "\nDescripcion: " + descripcion
+            + "\nPrecio Base: " + precioBase
+            + "\nStock: " + stock
+            + "\nIVA: " + iva;
+    }
+    
+    
 }
