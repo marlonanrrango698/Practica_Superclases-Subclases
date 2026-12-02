@@ -2,26 +2,6 @@
 <project-private xmlns="http://www.netbeans.org/ns/project-private/1">
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
-        <group>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Pago.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Paquete.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/ClienteOnline.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Producto.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Cliente.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/ProductoIce.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Empleado.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Tienda.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Refrigeracion.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Sucursal.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/UsuarioNetflix.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Factura.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Envio.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/ProductoOnline.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Contenido.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Limpieza.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Estudiante.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Persona.java</file>
-            <file>file:/C:/Users/User/OneDrive/Documentos/IST-17%20DE%20JULIO%20PAO%202DO/Programacion%20Orientada%20a%20Objetos/Proyectos%20Java%20Apache/Practica%20Superclases%20y%20Subclases/src/Modelo/Docente.java</file>
-        </group>
+        <group/>
     </open-files>
 </project-private>
